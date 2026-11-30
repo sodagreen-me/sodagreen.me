@@ -63,10 +63,10 @@ export const translations: Record<Locale, {
         description: '敬請期待',
         urlDisplay: '敬請期待',
       },
-      'soda-lyrics': {
-        title: 'SODA·LYRICS',
-        description: '敬請期待',
-        urlDisplay: '敬請期待',
+      'soda-folio': {
+        title: 'SODA·FOLIO',
+        description: '蘇打綠歌詞、專輯、演出歌單與創作光譜',
+        urlDisplay: 'folio.sodagreen.me',
       },
     },
     linksSectionTitle: '外部連結',
@@ -134,10 +134,10 @@ export const translations: Record<Locale, {
         description: '敬请期待',
         urlDisplay: '敬请期待',
       },
-      'soda-lyrics': {
-        title: 'SODA·LYRICS',
-        description: '敬请期待',
-        urlDisplay: '敬请期待',
+      'soda-folio': {
+        title: 'SODA·FOLIO',
+        description: '苏打绿歌词、专辑、演出歌单与创作光谱',
+        urlDisplay: 'folio.sodagreen.me',
       },
     },
     linksSectionTitle: '外部链接',
